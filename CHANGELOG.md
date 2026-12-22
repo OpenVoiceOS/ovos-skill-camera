@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.1a1](https://github.com/OpenVoiceOS/ovos-skill-camera/tree/1.4.1a1) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-camera/compare/1.4.0a6...1.4.1a1)
+
+**Merged pull requests:**
+
+- fix: accept ovos-plugin-manager 3 [\#109](https://github.com/OpenVoiceOS/ovos-skill-camera/pull/109) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [1.4.0a6](https://github.com/OpenVoiceOS/ovos-skill-camera/tree/1.4.0a6) (2026-11-19)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-camera/compare/1.4.0a5...1.4.0a6)
@@ -424,10 +432,6 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-camera/compare/V0.0.3...0.0.4a1)
 
-**Merged pull requests:**
-
-- Update requirements.txt [\#6](https://github.com/OpenVoiceOS/ovos-skill-camera/pull/6) ([JarbasAl](https://github.com/JarbasAl))
-
 ## [V0.0.3](https://github.com/OpenVoiceOS/ovos-skill-camera/tree/V0.0.3) (2024-11-17)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-camera/compare/0.0.3...V0.0.3)
@@ -435,10 +439,6 @@
 ## [0.0.3](https://github.com/OpenVoiceOS/ovos-skill-camera/tree/0.0.3) (2024-11-17)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-camera/compare/0.0.3a1...0.0.3)
-
-**Merged pull requests:**
-
-- Release 0.0.3a1 [\#4](https://github.com/OpenVoiceOS/ovos-skill-camera/pull/4) ([github-actions[bot]](https://github.com/apps/github-actions))
 
 ## [0.0.3a1](https://github.com/OpenVoiceOS/ovos-skill-camera/tree/0.0.3a1) (2024-11-17)
 
