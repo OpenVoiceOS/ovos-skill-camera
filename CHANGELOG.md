@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.1a2](https://github.com/OpenVoiceOS/ovos-skill-camera/tree/1.4.1a2) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-camera/compare/1.4.1a1...1.4.1a2)
+
+**Merged pull requests:**
+
+- chore: remove the GitLocalize leftovers [\#111](https://github.com/OpenVoiceOS/ovos-skill-camera/pull/111) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [1.4.1a1](https://github.com/OpenVoiceOS/ovos-skill-camera/tree/1.4.1a1) (2026-12-22)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-camera/compare/1.4.0a6...1.4.1a1)
@@ -412,10 +420,6 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-camera/compare/0.0.4...1.0.0a1)
 
-**Breaking changes:**
-
-- refactor!:adopt PHAL plugin [\#8](https://github.com/OpenVoiceOS/ovos-skill-camera/pull/8) ([JarbasAl](https://github.com/JarbasAl))
-
 ## [0.0.4](https://github.com/OpenVoiceOS/ovos-skill-camera/tree/0.0.4) (2024-12-26)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-camera/compare/V0.0.4...0.0.4)
@@ -423,10 +427,6 @@
 ## [V0.0.4](https://github.com/OpenVoiceOS/ovos-skill-camera/tree/V0.0.4) (2024-12-26)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-camera/compare/0.0.4a1...V0.0.4)
-
-**Merged pull requests:**
-
-- Release 0.0.4a1 [\#7](https://github.com/OpenVoiceOS/ovos-skill-camera/pull/7) ([github-actions[bot]](https://github.com/apps/github-actions))
 
 ## [0.0.4a1](https://github.com/OpenVoiceOS/ovos-skill-camera/tree/0.0.4a1) (2024-12-26)
 
