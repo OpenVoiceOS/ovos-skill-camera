@@ -17,7 +17,7 @@ Say "take a picture". The skill says "say cheese", takes the picture and plays a
 | Intent file | What the skill does | en-US example |
 |---|---|---|
 | `take_picture.intent` | Takes a picture, after a countdown if you ask for one | "snap a selfie" |
-| `have_camera.intent` | Says if a camera plugin answers | "is my webcam working" |
+| `have_camera.intent` | Says if a camera plugin has answered in the session | "is my webcam working" |
 | `picture_location.intent` | Says the pictures folder | "where do my pictures go" |
 
 The skill speaks "picture taken" or "i like taking pictures" after some pictures only. It picks at random.

@@ -37,10 +37,10 @@ The skill needs no internet connection.
 |---|---|---|
 | "take a picture" | The skill takes a picture. | "say cheese", and sometimes "picture taken" or "i like taking pictures" |
 | "take a picture in five seconds" | The skill counts down from 5, then takes a picture. | "say cheese", then the numbers |
-| "is the camera working" | The skill checks for a camera plugin. | "My camera is ready to use.", "The camera is functioning correctly." or "Yes, a camera is available." |
+| "is the camera working" | The skill says if a camera plugin has answered in the session. | "My camera is ready to use.", "The camera is functioning correctly." or "Yes, a camera is available." |
 | "where are my pictures saved" | The skill names the pictures folder. | "pictures are saved to ~/Pictures" |
 
-When no camera plugin answers, a request for a picture or a camera check gets "I can't access the camera."
+When no camera plugin has answered in the session, a request for a picture or a camera check gets "I can't access the camera."
 
 Other languages have their own sentences, for example "tira uma foto" (pt-PT), "mach ein Foto" (de-DE) and "prendre une photo" (fr-FR).
 [Voice commands](docs/voice-commands.md) lists all languages.
