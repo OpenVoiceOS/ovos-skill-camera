@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.1a3](https://github.com/OpenVoiceOS/ovos-skill-camera/tree/1.4.1a3) (2026-12-24)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-camera/compare/1.4.1a2...1.4.1a3)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#115](https://github.com/OpenVoiceOS/ovos-skill-camera/pull/115) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [1.4.1a2](https://github.com/OpenVoiceOS/ovos-skill-camera/tree/1.4.1a2) (2026-12-23)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-camera/compare/1.4.1a1...1.4.1a2)
@@ -400,10 +408,6 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-camera/compare/1.0.0...1.0.1a1)
 
-**Merged pull requests:**
-
-- pt-pt/translate [\#10](https://github.com/OpenVoiceOS/ovos-skill-camera/pull/10) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
-
 ## [1.0.0](https://github.com/OpenVoiceOS/ovos-skill-camera/tree/1.0.0) (2025-01-06)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-camera/compare/V1.0.0...1.0.0)
@@ -411,10 +415,6 @@
 ## [V1.0.0](https://github.com/OpenVoiceOS/ovos-skill-camera/tree/V1.0.0) (2025-01-06)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-camera/compare/1.0.0a1...V1.0.0)
-
-**Merged pull requests:**
-
-- Release 1.0.0a1 [\#9](https://github.com/OpenVoiceOS/ovos-skill-camera/pull/9) ([github-actions[bot]](https://github.com/apps/github-actions))
 
 ## [1.0.0a1](https://github.com/OpenVoiceOS/ovos-skill-camera/tree/1.0.0a1) (2025-01-06)
 
