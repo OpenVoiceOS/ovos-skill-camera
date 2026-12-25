@@ -122,3 +122,11 @@ def test_no_number_keeps_the_settings_fallback(countdown):
 def test_no_number_and_no_setting_does_not_count(countdown):
     skill = _make_skill("en-us")
     assert _spoken(skill, countdown) == []
+
+
+@pytest.mark.parametrize("countdown", ["", "5"])
+def test_a_language_that_numtag_does_not_read_still_takes_the_picture(countdown):
+    # numtag has no lexicon for Klingon in any release
+    skill = _make_skill("tlh")
+    assert _spoken(skill, countdown) == []
+    assert "ovos.phal.camera.get" in [call.args[0].msg_type for call in skill.bus.emit.call_args_list]

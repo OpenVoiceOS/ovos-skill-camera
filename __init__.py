@@ -3,7 +3,7 @@ import random
 import time
 from fractions import Fraction
 from os.path import dirname, exists, join
-from numtag import tag_numbers
+from numtag import UnsupportedLanguageError, tag_numbers
 from ovos_bus_client.message import Message
 from ovos_bus_client.session import SessionManager, Session
 from ovos_utils import classproperty
@@ -87,7 +87,11 @@ class WebcamSkill(OVOSSkill):
 
         self.speak_dialog("get_ready", wait=True)
 
-        mentions = tag_numbers(message.data.get("countdown", ""), self.lang)
+        try:
+            mentions = tag_numbers(message.data.get("countdown", ""), self.lang)
+        except UnsupportedLanguageError:
+            # Luxembourgish matches the German intents, and numtag does not read it
+            mentions = []
         countdown = int(Fraction(mentions[0].value)) if mentions else 0
         if countdown:
             self.do_countdown(countdown)
